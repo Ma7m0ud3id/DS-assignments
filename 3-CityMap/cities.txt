@@ -1,0 +1,8 @@
+Cairo Alexandria 220
+Cairo Tanta 95
+Tanta Alexandria 130
+Tanta Mansoura 55
+Cairo Mansoura 160
+Cairo Ismailia 130
+Mansoura Damietta 65
+Ismailia PortSaid 85
