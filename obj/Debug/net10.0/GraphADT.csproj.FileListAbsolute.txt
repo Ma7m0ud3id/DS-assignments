@@ -1,0 +1,14 @@
+C:\Users\mahmo\Downloads\OS\assignments  DS\bin\Debug\net10.0\GraphADT.exe
+C:\Users\mahmo\Downloads\OS\assignments  DS\bin\Debug\net10.0\GraphADT.deps.json
+C:\Users\mahmo\Downloads\OS\assignments  DS\bin\Debug\net10.0\GraphADT.runtimeconfig.json
+C:\Users\mahmo\Downloads\OS\assignments  DS\bin\Debug\net10.0\GraphADT.dll
+C:\Users\mahmo\Downloads\OS\assignments  DS\bin\Debug\net10.0\GraphADT.pdb
+C:\Users\mahmo\Downloads\OS\assignments  DS\obj\Debug\net10.0\GraphADT.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\mahmo\Downloads\OS\assignments  DS\obj\Debug\net10.0\GraphADT.AssemblyInfoInputs.cache
+C:\Users\mahmo\Downloads\OS\assignments  DS\obj\Debug\net10.0\GraphADT.AssemblyInfo.cs
+C:\Users\mahmo\Downloads\OS\assignments  DS\obj\Debug\net10.0\GraphADT.csproj.CoreCompileInputs.cache
+C:\Users\mahmo\Downloads\OS\assignments  DS\obj\Debug\net10.0\GraphADT.dll
+C:\Users\mahmo\Downloads\OS\assignments  DS\obj\Debug\net10.0\refint\GraphADT.dll
+C:\Users\mahmo\Downloads\OS\assignments  DS\obj\Debug\net10.0\GraphADT.pdb
+C:\Users\mahmo\Downloads\OS\assignments  DS\obj\Debug\net10.0\GraphADT.genruntimeconfig.cache
+C:\Users\mahmo\Downloads\OS\assignments  DS\obj\Debug\net10.0\ref\GraphADT.dll
